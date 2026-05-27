@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # flash_cart
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# flash_cart
+>>>>>>> b548a5fda4886898fd2d484d805fa08d07f9f5dc
